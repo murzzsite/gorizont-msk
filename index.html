@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Горизонт — новостройки Москвы. Квартиры от застройщика без комиссии</title>
+  <meta name="description" content="Продажа квартир в новостройках Москвы. 200+ ЖК от застройщиков, ипотека от 6,5%, сопровождение сделки бесплатно. Подберём квартиру за 24 часа.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#" class="logo">
+      <span class="logo__icon">
+        <svg width="30" height="30" viewBox="0 0 30 30" fill="none"><rect width="30" height="30" rx="8" fill="#1c3557"/><path d="M6 22l6-10 4 6 3-4 5 8H6z" fill="#c9963a"/><path d="M6 22h18" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </span>
+      <span class="logo__text">Горизонт<span class="logo__sub">Недвижимость</span></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#objects">Объекты</a>
+      <a href="#price">Цены</a>
+      <a href="#mortgage">Ипотека</a>
+      <a href="#process">Как купить</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <div class="header__right">
+      <a href="tel:+74951234567" class="header__phone">+7 (495) 123-45-67</a>
+      <a href="#contact" class="btn btn--sm">Подобрать квартиру</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="hero">
+  <div class="container hero__inner">
+    <div class="hero__content">
+      <div class="hero__badge">Москва · Новостройки · 200+ ЖК в базе</div>
+      <h1 class="hero__title">Найдите свою квартиру<br>в новостройке Москвы —<br><em>без комиссии и переплат</em></h1>
+      <p class="hero__desc">Подбираем квартиры от проверенных застройщиков. Помогаем с ипотекой, сопровождаем сделку от звонка до ключей — бесплатно для покупателя.</p>
+      <div class="hero__cta">
+        <a href="#contact" class="btn btn--lg btn--primary">Подобрать квартиру</a>
+        <a href="#objects" class="btn btn--lg btn--ghost">Смотреть объекты</a>
+      </div>
+    </div>
+    <div class="hero__card">
+      <div class="hero__card-title">Быстрый подбор</div>
+      <form class="quick-form" id="quickForm">
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+        <div class="quick-form__row">
+          <select class="qf-input" name="rooms">
+            <option value="">Комнаты</option>
+            <option>Студия</option>
+            <option>1-комн.</option>
+            <option>2-комн.</option>
+            <option>3-комн.</option>
+            <option>4+ комн.</option>
+          </select>
+          <select class="qf-input" name="budget">
+            <option value="">Бюджет</option>
+            <option>до 7 млн ₽</option>
+            <option>7–12 млн ₽</option>
+            <option>12–20 млн ₽</option>
+            <option>от 20 млн ₽</option>
+          </select>
+        </div>
+        <input type="text" class="qf-input" name="name" placeholder="Ваше имя" required>
+        <input type="tel" class="qf-input" name="phone" placeholder="+7 (___) ___-__-__" required>
+        <button type="submit" class="btn btn--primary btn--full">Найти варианты — бесплатно</button>
+      </form>
+      <p class="hero__card-note">Ответим в течение 15 минут в рабочее время</p>
+    </div>
+  </div>
+  <div class="container">
+    <div class="hero__stats">
+      <div class="hstat">
+        <div class="hstat__num"><span data-target="200">0</span>+</div>
+        <div class="hstat__label">ЖК в базе</div>
+      </div>
+      <div class="hstat">
+        <div class="hstat__num">0 ₽</div>
+        <div class="hstat__label">комиссия с покупателя</div>
+      </div>
+      <div class="hstat">
+        <div class="hstat__num">от <span data-target="12">0</span></div>
+        <div class="hstat__label">лет на рынке</div>
+      </div>
+      <div class="hstat">
+        <div class="hstat__num"><span data-target="3500">0</span>+</div>
+        <div class="hstat__label">сделок закрыто</div>
+      </div>
+      <div class="hstat">
+        <div class="hstat__num">24ч</div>
+        <div class="hstat__label">подбор под запрос</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ПРЕИМУЩЕСТВА ===== -->
+<section class="advantages" id="advantages">
+  <div class="container">
+    <h2 class="section-title section-title--center">Почему покупают через нас</h2>
+    <p class="section-sub section-sub--center">Работаем на стороне покупателя — наша задача найти лучший вариант, а не продать подороже</p>
+    <div class="adv-grid">
+      <div class="adv">
+        <div class="adv__icon">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="10" fill="#eef2ff"/><path d="M10 18l5 5 11-11" stroke="#1c3557" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3 class="adv__title">Бесплатно для покупателя</h3>
+        <p class="adv__desc">Наша комиссия — от застройщика. Вы не платите ничего сверх стоимости квартиры. Никаких скрытых сборов.</p>
+      </div>
+      <div class="adv">
+        <div class="adv__icon">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="10" fill="#eef2ff"/><rect x="9" y="9" width="18" height="18" rx="3" stroke="#1c3557" stroke-width="2"/><path d="M13 18h10M13 14h10M13 22h6" stroke="#1c3557" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </div>
+        <h3 class="adv__title">200+ ЖК в базе</h3>
+        <p class="adv__desc">Работаем со всеми крупными застройщиками Москвы и области. Предложим варианты под любой бюджет и район.</p>
+      </div>
+      <div class="adv">
+        <div class="adv__icon">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="10" fill="#eef2ff"/><path d="M18 9a9 9 0 100 18A9 9 0 0018 9zm0 5v4l3 3" stroke="#1c3557" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3 class="adv__title">Подбор за 24 часа</h3>
+        <p class="adv__desc">Оставьте запрос — в течение суток пришлём подборку квартир, которые точно подходят под ваши критерии.</p>
+      </div>
+      <div class="adv">
+        <div class="adv__icon">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="10" fill="#eef2ff"/><path d="M18 10c-4.4 0-8 3.6-8 8s3.6 8 8 8 8-3.6 8-8-3.6-8-8-8zm-1 4h2v5h-2v-5zm0 7h2v2h-2v-2z" fill="#1c3557" opacity=".15"/><path d="M18 10c-4.4 0-8 3.6-8 8s3.6 8 8 8 8-3.6 8-8-3.6-8-8-8zM17 14h2v5h-2V14zm0 7h2v2h-2v-2z" stroke="#1c3557" stroke-width="1.8"/></svg>
+        </div>
+        <h3 class="adv__title">Юридическая проверка</h3>
+        <p class="adv__desc">Проверяем каждый объект на чистоту перед показом. Сопровождаем сделку и контролируем договор.</p>
+      </div>
+      <div class="adv">
+        <div class="adv__icon">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="10" fill="#eef2ff"/><path d="M11 18c0-3.9 3.1-7 7-7s7 3.1 7 7v2a2 2 0 01-2 2H13a2 2 0 01-2-2v-2z" stroke="#1c3557" stroke-width="2"/><path d="M18 11V9M14 12.5l-1-1.7M22 12.5l1-1.7" stroke="#1c3557" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </div>
+        <h3 class="adv__title">Ипотека от 6,5%</h3>
+        <p class="adv__desc">Аккредитованы в 25+ банках. Подберём программу с минимальной ставкой и поможем с одобрением.</p>
+      </div>
+      <div class="adv">
+        <div class="adv__icon">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="10" fill="#eef2ff"/><circle cx="18" cy="14" r="4" stroke="#1c3557" stroke-width="2"/><path d="M11 27c0-3.9 3.1-7 7-7s7 3.1 7 7" stroke="#1c3557" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3 class="adv__title">Личный менеджер</h3>
+        <p class="adv__desc">Один специалист ведёт вас от первого звонка до получения ключей. На связи 7 дней в неделю.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ОБЪЕКТЫ ===== -->
+<section class="objects" id="objects">
+  <div class="container">
+    <h2 class="section-title section-title--center">Популярные объекты</h2>
+    <p class="section-sub section-sub--center">Актуальные новостройки с лучшим соотношением цена / качество</p>
+    <div class="obj-grid">
+
+      <div class="obj obj--hot">
+        <div class="obj__badges"><span class="obj__badge obj__badge--hot">Горячее</span><span class="obj__badge obj__badge--sale">Скидка 3%</span></div>
+        <div class="obj__img">
+          <div class="obj__img-placeholder">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><path d="M8 40V20l16-10 16 10v20H8z" stroke="#c9963a" stroke-width="2" stroke-linejoin="round"/><rect x="18" y="28" width="12" height="12" rx="1" stroke="#c9963a" stroke-width="2"/><path d="M20 24h8M20 20h8" stroke="#c9963a" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+        </div>
+        <div class="obj__body">
+          <div class="obj__name">ЖК «Серебряный бор»</div>
+          <div class="obj__loc">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1a4 4 0 014 4c0 3-4 8-4 8S3 8 3 5a4 4 0 014-4z" stroke="#94a3b8" stroke-width="1.3"/><circle cx="7" cy="5" r="1.5" stroke="#94a3b8" stroke-width="1.3"/></svg>
+            ЗАО · м. Крылатское · 12 мин
+          </div>
+          <div class="obj__meta">
+            <span>1–3 комн.</span>
+            <span>38–98 м²</span>
+            <span>Сдача: Q2 2026</span>
+          </div>
+          <div class="obj__price">от 8 900 000 ₽</div>
+          <a href="#contact" class="btn btn--outline btn--sm obj__btn">Узнать подробнее</a>
+        </div>
+      </div>
+
+      <div class="obj">
+        <div class="obj__badges"><span class="obj__badge obj__badge--ready">Сдан</span></div>
+        <div class="obj__img">
+          <div class="obj__img-placeholder obj__img-placeholder--2">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><path d="M8 40V20l16-10 16 10v20H8z" stroke="#1c3557" stroke-width="2" stroke-linejoin="round"/><rect x="18" y="28" width="12" height="12" rx="1" stroke="#1c3557" stroke-width="2"/></svg>
+          </div>
+        </div>
+        <div class="obj__body">
+          <div class="obj__name">ЖК «Кунцево Парк»</div>
+          <div class="obj__loc">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1a4 4 0 014 4c0 3-4 8-4 8S3 8 3 5a4 4 0 014-4z" stroke="#94a3b8" stroke-width="1.3"/><circle cx="7" cy="5" r="1.5" stroke="#94a3b8" stroke-width="1.3"/></svg>
+            ЗАО · м. Молодёжная · 5 мин
+          </div>
+          <div class="obj__meta">
+            <span>2–4 комн.</span>
+            <span>62–140 м²</span>
+            <span>Бизнес-класс</span>
+          </div>
+          <div class="obj__price">от 15 800 000 ₽</div>
+          <a href="#contact" class="btn btn--outline btn--sm obj__btn">Узнать подробнее</a>
+        </div>
+      </div>
+
+      <div class="obj">
+        <div class="obj__badges"><span class="obj__badge obj__badge--new">Старт продаж</span></div>
+        <div class="obj__img">
+          <div class="obj__img-placeholder obj__img-placeholder--3">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><path d="M8 40V20l16-10 16 10v20H8z" stroke="#16a34a" stroke-width="2" stroke-linejoin="round"/><rect x="18" y="28" width="12" height="12" rx="1" stroke="#16a34a" stroke-width="2"/></svg>
+          </div>
+        </div>
+        <div class="obj__body">
+          <div class="obj__name">ЖК «Речной квартал»</div>
+          <div class="obj__loc">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1a4 4 0 014 4c0 3-4 8-4 8S3 8 3 5a4 4 0 014-4z" stroke="#94a3b8" stroke-width="1.3"/><circle cx="7" cy="5" r="1.5" stroke="#94a3b8" stroke-width="1.3"/></svg>
+            СЗАО · м. Речной вокзал · 8 мин
+          </div>
+          <div class="obj__meta">
+            <span>Студии, 1–2к</span>
+            <span>24–62 м²</span>
+            <span>Сдача: Q1 2027</span>
+          </div>
+          <div class="obj__price">от 6 200 000 ₽</div>
+          <a href="#contact" class="btn btn--outline btn--sm obj__btn">Узнать подробнее</a>
+        </div>
+      </div>
+
+      <div class="obj">
+        <div class="obj__badges"><span class="obj__badge obj__badge--sale">Рассрочка 0%</span></div>
+        <div class="obj__img">
+          <div class="obj__img-placeholder obj__img-placeholder--4">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><path d="M8 40V20l16-10 16 10v20H8z" stroke="#c9963a" stroke-width="2" stroke-linejoin="round"/><rect x="18" y="28" width="12" height="12" rx="1" stroke="#c9963a" stroke-width="2"/></svg>
+          </div>
+        </div>
+        <div class="obj__body">
+          <div class="obj__name">ЖК «Парк Победы»</div>
+          <div class="obj__loc">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1a4 4 0 014 4c0 3-4 8-4 8S3 8 3 5a4 4 0 014-4z" stroke="#94a3b8" stroke-width="1.3"/><circle cx="7" cy="5" r="1.5" stroke="#94a3b8" stroke-width="1.3"/></svg>
+            ЗАО · м. Парк Победы · 3 мин
+          </div>
+          <div class="obj__meta">
+            <span>2–4 комн.</span>
+            <span>70–135 м²</span>
+            <span>Сдача: Q4 2026</span>
+          </div>
+          <div class="obj__price">от 12 500 000 ₽</div>
+          <a href="#contact" class="btn btn--outline btn--sm obj__btn">Узнать подробнее</a>
+        </div>
+      </div>
+
+      <div class="obj">
+        <div class="obj__badges"><span class="obj__badge obj__badge--hot">Акция</span></div>
+        <div class="obj__img">
+          <div class="obj__img-placeholder obj__img-placeholder--5">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><path d="M8 40V20l16-10 16 10v20H8z" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round"/><rect x="18" y="28" width="12" height="12" rx="1" stroke="#7c3aed" stroke-width="2"/></svg>
+          </div>
+        </div>
+        <div class="obj__body">
+          <div class="obj__name">ЖК «Бутово Парк»</div>
+          <div class="obj__loc">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1a4 4 0 014 4c0 3-4 8-4 8S3 8 3 5a4 4 0 014-4z" stroke="#94a3b8" stroke-width="1.3"/><circle cx="7" cy="5" r="1.5" stroke="#94a3b8" stroke-width="1.3"/></svg>
+            ЮЗАО · м. Бунинская · 7 мин
+          </div>
+          <div class="obj__meta">
+            <span>Студии, 1к</span>
+            <span>22–48 м²</span>
+            <span>Сдача: Q3 2026</span>
+          </div>
+          <div class="obj__price">от 5 900 000 ₽</div>
+          <a href="#contact" class="btn btn--outline btn--sm obj__btn">Узнать подробнее</a>
+        </div>
+      </div>
+
+      <div class="obj">
+        <div class="obj__img">
+          <div class="obj__img-placeholder obj__img-placeholder--6">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><path d="M8 40V20l16-10 16 10v20H8z" stroke="#0f766e" stroke-width="2" stroke-linejoin="round"/><rect x="18" y="28" width="12" height="12" rx="1" stroke="#0f766e" stroke-width="2"/></svg>
+          </div>
+        </div>
+        <div class="obj__body">
+          <div class="obj__name">ЖК «Мичурино»</div>
+          <div class="obj__loc">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1a4 4 0 014 4c0 3-4 8-4 8S3 8 3 5a4 4 0 014-4z" stroke="#94a3b8" stroke-width="1.3"/><circle cx="7" cy="5" r="1.5" stroke="#94a3b8" stroke-width="1.3"/></svg>
+            ЗАО · м. Очаково · 10 мин
+          </div>
+          <div class="obj__meta">
+            <span>1–2 комн.</span>
+            <span>38–68 м²</span>
+            <span>Сдача: Q1 2026</span>
+          </div>
+          <div class="obj__price">от 7 400 000 ₽</div>
+          <a href="#contact" class="btn btn--outline btn--sm obj__btn">Узнать подробнее</a>
+        </div>
+      </div>
+
+    </div>
+    <div class="objects__more">
+      <p>Это лишь часть базы. Оставьте запрос — подберём варианты под ваши условия из 200+ ЖК.</p>
+      <a href="#contact" class="btn btn--primary">Получить полную подборку</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ПРАЙС ===== -->
+<section class="price" id="price">
+  <div class="container">
+    <h2 class="section-title section-title--center">Цены на квартиры в новостройках</h2>
+    <p class="section-sub section-sub--center">Актуальные диапазоны цен — уточняйте под конкретный ЖК</p>
+    <div class="price-wrap">
+      <table class="price-table">
+        <thead>
+          <tr>
+            <th>Тип квартиры</th>
+            <th>Площадь</th>
+            <th>Цена от</th>
+            <th>Сдача</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Студия</td>
+            <td>22–32 м²</td>
+            <td class="price-val">от 5 900 000 ₽</td>
+            <td>Q2–Q3 2026</td>
+          </tr>
+          <tr class="price-highlight">
+            <td><strong>1-комнатная</strong></td>
+            <td>36–56 м²</td>
+            <td class="price-val"><strong>от 7 200 000 ₽</strong></td>
+            <td>Q2 2026</td>
+          </tr>
+          <tr class="price-highlight">
+            <td><strong>2-комнатная</strong></td>
+            <td>58–80 м²</td>
+            <td class="price-val"><strong>от 11 400 000 ₽</strong></td>
+            <td>Q3 2026</td>
+          </tr>
+          <tr>
+            <td>3-комнатная</td>
+            <td>82–112 м²</td>
+            <td class="price-val">от 16 800 000 ₽</td>
+            <td>Q4 2026</td>
+          </tr>
+          <tr>
+            <td>4+ комнатная</td>
+            <td>от 120 м²</td>
+            <td class="price-val">от 25 000 000 ₽</td>
+            <td>2026–2027</td>
+          </tr>
+          <tr class="price-total">
+            <td><strong>Бизнес-класс</strong></td>
+            <td>от 60 м²</td>
+            <td class="price-val"><strong>от 14 500 000 ₽</strong></td>
+            <td>Уточнить</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="price-note">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="#eef2ff"/><path d="M10 9v5M10 7v.5" stroke="#1c3557" stroke-width="1.8" stroke-linecap="round"/></svg>
+        Цены действительны на текущую дату и могут меняться в зависимости от этажа, планировки и акций застройщика. Для получения точной стоимости — оставьте заявку.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ИПОТЕКА ===== -->
+<section class="mortgage" id="mortgage">
+  <div class="container">
+    <div class="mortgage__inner">
+      <div class="mortgage__content">
+        <h2 class="section-title">Ипотека без<br>лишних хлопот</h2>
+        <p class="section-sub">Подберём программу из 25+ банков с минимальной ставкой. Помогаем получить одобрение даже при сложной ситуации.</p>
+        <div class="mort-list">
+          <div class="mort-item">
+            <div class="mort-item__icon">✦</div>
+            <div>
+              <strong>Семейная ипотека</strong>
+              <span>от 6% для семей с детьми до 18 лет</span>
+            </div>
+          </div>
+          <div class="mort-item">
+            <div class="mort-item__icon">✦</div>
+            <div>
+              <strong>Льготная ипотека</strong>
+              <span>от 8% для широкого круга покупателей</span>
+            </div>
+          </div>
+          <div class="mort-item">
+            <div class="mort-item__icon">✦</div>
+            <div>
+              <strong>IT-ипотека</strong>
+              <span>от 5% для сотрудников IT-компаний</span>
+            </div>
+          </div>
+          <div class="mort-item">
+            <div class="mort-item__icon">✦</div>
+            <div>
+              <strong>Рассрочка от застройщика</strong>
+              <span>0% на срок строительства — в ряде ЖК</span>
+            </div>
+          </div>
+        </div>
+        <a href="#contact" class="btn btn--primary">Рассчитать ипотеку</a>
+      </div>
+      <div class="mortgage__calc">
+        <div class="calc-card">
+          <div class="calc-card__title">Примерный расчёт</div>
+          <div class="calc-row">
+            <span>Стоимость квартиры</span>
+            <span class="calc-val">10 000 000 ₽</span>
+          </div>
+          <div class="calc-row">
+            <span>Первоначальный взнос (20%)</span>
+            <span class="calc-val">2 000 000 ₽</span>
+          </div>
+          <div class="calc-row">
+            <span>Сумма ипотеки</span>
+            <span class="calc-val">8 000 000 ₽</span>
+          </div>
+          <div class="calc-row">
+            <span>Ставка (семейная)</span>
+            <span class="calc-val">6% годовых</span>
+          </div>
+          <div class="calc-row">
+            <span>Срок</span>
+            <span class="calc-val">25 лет</span>
+          </div>
+          <div class="calc-row calc-row--total">
+            <span>Платёж в месяц</span>
+            <span class="calc-val calc-val--big">≈ 51 500 ₽</span>
+          </div>
+          <a href="#contact" class="btn btn--primary btn--full" style="margin-top:16px">Рассчитать под мою ситуацию</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ПРОЦЕСС ===== -->
+<section class="process" id="process">
+  <div class="container">
+    <h2 class="section-title section-title--center">Как купить квартиру через нас</h2>
+    <p class="section-sub section-sub--center">Пять шагов — от первого звонка до ключей в руках</p>
+    <div class="steps-grid">
+      <div class="step">
+        <div class="step__num">01</div>
+        <h3 class="step__title">Бесплатная консультация</h3>
+        <p class="step__desc">Обсуждаем бюджет, район, планировку и пожелания. Отвечаем на все вопросы. Без обязательств.</p>
+      </div>
+      <div class="step">
+        <div class="step__num">02</div>
+        <h3 class="step__title">Подбор объектов</h3>
+        <p class="step__desc">В течение 24 часов готовим персональную подборку из 200+ ЖК, которые соответствуют вашему запросу.</p>
+      </div>
+      <div class="step">
+        <div class="step__num">03</div>
+        <h3 class="step__title">Показ и выбор</h3>
+        <p class="step__desc">Организуем просмотры — лично или онлайн. Выезжаем в любой день недели, в удобное время.</p>
+      </div>
+      <div class="step">
+        <div class="step__num">04</div>
+        <h3 class="step__title">Ипотека и документы</h3>
+        <p class="step__desc">Помогаем с одобрением ипотеки в лучшем банке. Проверяем договор — защищаем ваши интересы.</p>
+      </div>
+      <div class="step">
+        <div class="step__num">05</div>
+        <h3 class="step__title">Сделка и ключи</h3>
+        <p class="step__desc">Сопровождаем регистрацию в Росреестре. Принимаем квартиру у застройщика вместе с вами.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ОТЗЫВЫ ===== -->
+<section class="reviews" id="reviews">
+  <div class="container">
+    <h2 class="section-title section-title--center">Что говорят наши клиенты</h2>
+    <p class="section-sub section-sub--center">3 500+ счастливых собственников за 12 лет</p>
+    <div class="reviews-grid">
+      <div class="review">
+        <div class="review__header">
+          <div class="review__avatar">АП</div>
+          <div>
+            <div class="review__name">Алексей П.</div>
+            <div class="review__role">Купил 2к в ЖК «Серебряный бор»</div>
+          </div>
+          <div class="review__stars">★★★★★</div>
+        </div>
+        <p class="review__text">«Обратился с бюджетом 10 млн и сомнениями — первая покупка. Менеджер Дарья нашла вариант за день, помогла с семейной ипотекой. Ставку одобрили 6,2% — сам бы точно не нашёл лучше. Ключи получил через 3 месяца после старта продаж.»</p>
+        <div class="review__result">ипотека 6,2% · сделка за 6 недель</div>
+      </div>
+      <div class="review">
+        <div class="review__header">
+          <div class="review__avatar">МС</div>
+          <div>
+            <div class="review__name">Марина С.</div>
+            <div class="review__role">Студия в ЖК «Бутово Парк»</div>
+          </div>
+          <div class="review__stars">★★★★★</div>
+        </div>
+        <p class="review__text">«Искала студию до 7 миллионов у метро. Казалось, что такого нет. Ребята нашли три варианта и один из них — с акцией застройщика, итого 5,9. Всё быстро, документы оформили сами, я почти ничего не делала. Рекомендую всем, кто покупает впервые.»</p>
+        <div class="review__result">сэкономили 500 000 ₽ на акции</div>
+      </div>
+      <div class="review">
+        <div class="review__header">
+          <div class="review__avatar">ВК</div>
+          <div>
+            <div class="review__name">Виктор К.</div>
+            <div class="review__role">3к в ЖК «Парк Победы»</div>
+          </div>
+          <div class="review__stars">★★★★★</div>
+        </div>
+        <p class="review__text">«Покупал инвестиционно, важен был район и ликвидность. Получил аналитику по трём ЖК с прогнозом роста, выбрал Парк Победы — и не пожалел. Через год стоимость выросла на 18%. Работа агентства очень профессиональная, рекомендую.»</p>
+        <div class="review__result">рост стоимости +18% за год</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="faq" id="faq">
+  <div class="container">
+    <h2 class="section-title section-title--center">Частые вопросы</h2>
+    <div class="faq-list">
+      <details class="faq__item">
+        <summary class="faq__question">Вы берёте комиссию с покупателя?
+          <svg class="faq__arrow" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="#1c3557" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </summary>
+        <div class="faq__answer">Нет. Наши услуги для покупателя полностью бесплатны. Агентство получает вознаграждение от застройщика — это стандартная практика рынка и никак не влияет на цену квартиры для вас.</div>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__question">Можно ли купить квартиру полностью онлайн?
+          <svg class="faq__arrow" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="#1c3557" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </summary>
+        <div class="faq__answer">Да. Проводим онлайн-показы, помогаем с дистанционным подписанием договора и регистрацией через электронные сервисы. Многие клиенты закрывают сделку не приезжая на объект.</div>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__question">Как быстро вы находите варианты после запроса?
+          <svg class="faq__arrow" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="#1c3557" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </summary>
+        <div class="faq__answer">В течение 24 часов после консультации присылаем персональную подборку из актуальных объектов. В большинстве случаев — быстрее, в течение нескольких часов.</div>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__question">Помогаете ли с ипотекой, если плохая кредитная история?
+          <svg class="faq__arrow" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="#1c3557" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </summary>
+        <div class="faq__answer">Да, у нас есть банки-партнёры с более лояльными условиями одобрения. Рассмотрим вашу ситуацию индивидуально и предложим наиболее реалистичный вариант.</div>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__question">Проверяете ли вы застройщика перед тем, как предложить объект?
+          <svg class="faq__arrow" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="#1c3557" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </summary>
+        <div class="faq__answer">Обязательно. В нашей базе — только аккредитованные застройщики с проверенными документами, эскроу-счетами и хорошей историей сданных объектов. Мы не работаем с рискованными проектами.</div>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__question">Что такое эскроу-счёт и насколько это безопасно?
+          <svg class="faq__arrow" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="#1c3557" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </summary>
+        <div class="faq__answer">Эскроу — это специальный счёт в банке, куда поступают деньги покупателя. Застройщик получает их только после сдачи дома. Это защищает вас от долгостроя: если объект не сдан — деньги возвращают. Все наши объекты — только по эскроу.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ФОРМА + КОНТАКТЫ ===== -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact-inner">
+      <div class="contact-info">
+        <h2 class="section-title">Подберём квартиру<br>за 24 часа — бесплатно</h2>
+        <p class="section-sub">Расскажите о своём запросе — пришлём подборку из 200+ ЖК и рассчитаем ипотеку.</p>
+        <div class="contact-cards">
+          <div class="contact-card">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M3 5a2 2 0 012-2h2.5l1 4-2 1.5a12 12 0 005 5l1.5-2 4 1V17a2 2 0 01-2 2A16 16 0 013 5z" stroke="#1c3557" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            <div>
+              <div class="contact-card__label">Телефон</div>
+              <a href="tel:+74951234567" class="contact-card__val">+7 (495) 123-45-67</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M19 3L9 13M19 3l-6 18-4-8-8-4 18-6z" stroke="#1c3557" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div>
+              <div class="contact-card__label">Telegram</div>
+              <a href="https://t.me/gorizont_msk" target="_blank" rel="noopener" class="contact-card__val">@gorizont_msk</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M3 5h16a1 1 0 011 1v10a1 1 0 01-1 1H3a1 1 0 01-1-1V6a1 1 0 011-1z" stroke="#1c3557" stroke-width="1.8"/><path d="M2 6l9 7 9-7" stroke="#1c3557" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <div>
+              <div class="contact-card__label">Email</div>
+              <a href="mailto:info@gorizont-msk.ru" class="contact-card__val">info@gorizont-msk.ru</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="9" stroke="#1c3557" stroke-width="1.8"/><path d="M11 7v4l2 2" stroke="#1c3557" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <div>
+              <div class="contact-card__label">Режим работы</div>
+              <div class="contact-card__val">Пн–Вс, 9:00–21:00</div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-addr">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 1.5a5 5 0 015 5c0 3.5-5 9-5 9S3 10 3 6.5a5 5 0 015-5z" stroke="#1c3557" stroke-width="1.5"/><circle cx="8" cy="6.5" r="1.5" stroke="#1c3557" stroke-width="1.5"/></svg>
+          Москва, ул. Тверская, 15, офис 201
+        </div>
+      </div>
+      <div class="form-wrap">
+        <form class="form" id="leadForm" novalidate>
+          <h3 class="form__title">Заявка на подбор</h3>
+          <p class="form__subtitle">Бесплатно · Ответим за 15 минут</p>
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+          <div class="form__group">
+            <label class="form__label">Ваше имя *</label>
+            <input type="text" name="name" class="form__input" placeholder="Иван Иванов" required>
+          </div>
+          <div class="form__group">
+            <label class="form__label">Телефон *</label>
+            <input type="tel" name="phone" class="form__input" placeholder="+7 (___) ___-__-__" required>
+          </div>
+          <div class="form__group">
+            <label class="form__label">Бюджет</label>
+            <select name="budget" class="form__input form__select">
+              <option value="">Выберите бюджет</option>
+              <option>до 7 млн ₽</option>
+              <option>7–12 млн ₽</option>
+              <option>12–20 млн ₽</option>
+              <option>от 20 млн ₽</option>
+            </select>
+          </div>
+          <div class="form__group">
+            <label class="form__label">Тип квартиры</label>
+            <select name="rooms" class="form__input form__select">
+              <option value="">Количество комнат</option>
+              <option>Студия</option>
+              <option>1-комнатная</option>
+              <option>2-комнатная</option>
+              <option>3-комнатная</option>
+              <option>4+ комнатная</option>
+            </select>
+          </div>
+          <div class="form__group">
+            <label class="form__label">Пожелания по району / ЖК</label>
+            <textarea name="comment" class="form__input form__textarea" placeholder="Предпочтительный район, метро, ЖК, этаж, планировка..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Подобрать квартиру бесплатно</button>
+          <p class="form__privacy">Нажимая кнопку, вы соглашаетесь с <a href="#">политикой конфиденциальности</a></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__logo">
+      <a href="#" class="logo">
+        <span class="logo__icon"><svg width="22" height="22" viewBox="0 0 30 30" fill="none"><rect width="30" height="30" rx="8" fill="#1c3557"/><path d="M6 22l6-10 4 6 3-4 5 8H6z" fill="#c9963a"/></svg></span>
+        <span class="logo__text">Горизонт<span class="logo__sub footer__logo-sub"> Недвижимость</span></span>
+      </a>
+      <p class="footer__tagline">Новостройки Москвы · Без комиссии · с 2012 года</p>
+    </div>
+    <nav class="footer__nav">
+      <a href="#objects">Объекты</a>
+      <a href="#price">Цены</a>
+      <a href="#mortgage">Ипотека</a>
+      <a href="#process">Как купить</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="footer__legal">
+      <a href="tel:+74951234567" class="footer__phone">+7 (495) 123-45-67</a>
+      <p style="font-size:13px;color:#78716c">Москва, ул. Тверская, 15</p>
+      <p><a href="#" style="font-size:13px;color:#78716c;text-decoration:none">Политика конфиденциальности</a></p>
+      <p class="footer__copy">© <span id="year"></span> Горизонт. Все права защищены.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== FAB ===== -->
+<a href="https://t.me/gorizont_msk" class="fab" target="_blank" rel="noopener" title="Написать в Telegram">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M21.5 2.5L2 10l7 2.5M21.5 2.5l-5.5 19-7-9M21.5 2.5L9 12.5m0 0L11.5 21" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
